@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="10" fill="#2C3E50"/>
+  <g transform="translate(10,10)">
+    <path d="M6 28 L18 28 L12 8 Z" fill="#4DA6FF"/>
+    <circle cx="36" cy="18" r="10" fill="#FFF"/>
+    <text x="6" y="46" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#2C3E50">FAB</text>
+  </g>
+</svg>
